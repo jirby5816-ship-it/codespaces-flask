@@ -27,5 +27,52 @@
       ]
     }
   },
-  "forwardPorts": [5000]
+  "forwardPorts": [
+    5000
+  ],
+  "features": {
+    "ghcr.io/rocker-org/devcontainer-features/apt-packages:1": {
+      "upgradePackages": true,
+      "packages": "curl,nano"
+    },
+    "ghcr.io/eliises/devcontainer-features/bash-profile:1": {
+      "command": "alias k=kubectl",
+      "file": "$_CONTAINER_USER_HOME/.bashrc"
+    },
+    "ghcr.io/wxw-matt/devcontainer-features/apt:0": {
+      "clean_cache": true,
+      "local_mirror": true
+    },
+    "ghcr.io/wxw-matt/devcontainer-features/command_runner:0": {},
+    "ghcr.io/wxw-matt/devcontainer-features/script_runner:0": {},
+    "ghcr.io/nordcominc/devcontainer-features/android-sdk:1": {},
+    "ghcr.io/casl0/devcontainer-features/android-sdk:1": {
+      "installNdk": true,
+      "installCmake": true,
+      "cmakeVersion": "3.10.2"
+    },
+    "ghcr.io/devcontainers-extra/features/alp-asdf:2": {
+      "version": "latest"
+    },
+    "ghcr.io/devcontainers-extra/features/apt-get-packages:1": {
+      "clean_ppas": true,
+      "preserve_apt_list": true,
+      "force_ppas_on_non_ubuntu": true,
+      "packages": "build-essential",
+      "ppas": "ppa:deadsnakes/ppa"
+    },
+    "ghcr.io/devcontainers-extra/features/apt-packages:1": {
+      "clean_ppas": true,
+      "preserve_apt_list": true,
+      "force_ppas_on_non_ubuntu": true,
+      "packages": "build-essential",
+      "ppas": "ppa:deadsnakes/ppa"
+    },
+    "ghcr.io/devcontainers-extra/features/bash-command:1": {
+      "command": "echo hi!"
+    },
+    "ghcr.io/szkiba/devcontainer-features/bats:1": {
+      "version": "latest"
+    }
+  }
 }
